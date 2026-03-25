@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+    <h2 id="formTitle">🎵 Thêm bài hát</h2>
+
+    <div class="form">
+        <input type="text" id="songs" placeholder="Tên bài hát">
+        <input type="text" id="singer" placeholder="Ca sĩ">
+        <button onclick="handleSubmit()" id="submitBtn">Thêm</button>
+    </div>
+
+    <input type="text" id="search" placeholder="🔍 Tìm theo tên bài hát..." oninput="searchSongs()">
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Tên bài hát</th>
+                <th>Ca sĩ</th>
+                <th>Thao tác</th>
+            </tr>
+        </thead>
+        <tbody id="songTable"></tbody>
+    </table>
+
+</div>
+   
+
+   <script src="script.js"></script>
+</body>
+</html>

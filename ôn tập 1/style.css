@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    /* Tone sáng 1: Xám khói nhạt cho nền ngoài cùng */
+    background: #f0f2f5; 
+    color: #333333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    /* Tone sáng 2: Trắng tinh khiết cho thẻ Card nổi lên */
+    background: #ffffff; 
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08); /* Đổ bóng xám nhẹ */
+}
+
+h2 {
+    text-align: center;
+    color: #1DB954; /* Điểm nhấn xanh lá Spotify */
+    margin-bottom: 25px;
+    font-weight: 700;
+    font-size: 28px;
+    letter-spacing: -0.5px;
+}
+
+/* Khu vực Thêm bài hát */
+.form {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.form input {
+    flex: 1;
+    padding: 14px 15px;
+    background: #f9fafb; /* Xám rất nhạt cho ô nhập liệu */
+    color: #111827;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb; /* Viền xám mảnh */
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.form input:focus {
+    outline: none;
+    border-color: #1DB954;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(29, 185, 84, 0.15); /* Quầng sáng xanh khi nhấp vào */
+}
+
+.form input::placeholder {
+    color: #9ca3af;
+}
+
+.form button {
+    padding: 14px 30px;
+    background: #1DB954;
+    border: none;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 15px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 6px rgba(29, 185, 84, 0.2);
+}
+
+.form button:hover {
+    background: #1ed760;
+    transform: translateY(-2px); /* Hiệu ứng nẩy lên nhẹ */
+    box-shadow: 0 6px 12px rgba(29, 185, 84, 0.3);
+}
+
+/* Ô tìm kiếm */
+#search {
+    width: 100%;
+    padding: 15px 20px;
+    margin: 10px 0 25px;
+    border-radius: 50px;
+    background: #f9fafb;
+    color: #111827;
+    border: 1px solid #e5e7eb;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+#search:focus {
+    outline: none;
+    background: #ffffff;
+    border-color: #1DB954;
+    box-shadow: 0 0 0 3px rgba(29, 185, 84, 0.15);
+}
+
+#search::placeholder {
+    color: #9ca3af;
+}
+
+/* Bảng hiển thị bài hát */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #4b5563;
+}
+
+thead th {
+    text-align: left;
+    padding: 12px 15px;
+    border-bottom: 2px solid #e5e7eb;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #6b7280;
+}
+
+thead th:nth-child(1),
+thead th:nth-child(4) {
+    text-align: center;
+}
+
+tbody td {
+    padding: 15px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 15px;
+    color: #111827; /* Tên bài hát màu đậm */
+    font-weight: 500;
+}
+
+tbody td:nth-child(1),
+tbody td:nth-child(4) {
+    text-align: center;
+}
+
+tbody td:nth-child(3) {
+    color: #6b7280; /* Tên ca sĩ nhạt màu hơn tên bài hát */
+    font-weight: 400;
+}
+
+tbody tr {
+    transition: background 0.2s ease;
+}
+
+tbody tr:hover {
+    background: #f3f4f6; /* Đổi màu nền xám nhẹ khi di chuột qua dòng */
+}
+
+/* Nút Sửa / Xóa */
+td button {
+    padding: 8px 16px;
+    border-radius: 50px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.2s;
+    margin: 0 4px;
+}
+
+td button:nth-child(1) { /* Nút Sửa */
+    background: #ffffff;
+    color: #3b82f6; /* Trữ xanh dương viền xanh */
+    border: 1px solid #3b82f6;
+}
+
+td button:nth-child(1):hover {
+    background: #eff6ff;
+    transform: scale(1.05);
+}
+
+td button:nth-child(2) { /* Nút Xóa */
+    background: #fee2e2; /* Nền đỏ nhạt */
+    color: #ef4444; /* Chữ đỏ đậm */
+    border: 1px solid transparent;
+}
+
+td button:nth-child(2):hover {
+    background: #fecaca;
+    transform: scale(1.05);
+}
